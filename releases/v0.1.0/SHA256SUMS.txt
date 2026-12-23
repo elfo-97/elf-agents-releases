@@ -1,2 +1,2 @@
-68d7fa778793ade97e97aa0fba3541d22f52acf0904da5bea833fd205138a489  ElfAgents-Setup-0.1.0-win-x64.exe
-94f1c6b46aba526c83a7c8e0bfbf41e38f089d2e2fe440bbd427ca936a9ebb9d  ElfAgents-0.1.0-win-x64.zip
+63ee0859d63b0fc01f3e8a67b7146fe004a0bb21ae314d0763f36c8fa0ab2891  ElfAgents-Setup-0.1.0-win-x64.exe
+ea7d20f09c103a9bf90c9f09a10889c1be01e5504c4d33ca18e2700f48759a79  ElfAgents-0.1.0-win-x64.zip
