@@ -13,7 +13,7 @@ Source code is maintained separately. Do not commit source code, tokens, or secr
 ## Verification
 
 ```powershell
-Get-FileHash .\ElfAgents-Setup-0.1.0-win-x64.exe -Algorithm SHA256
+Get-FileHash .\ElfAgents-Setup-0.1.1-win-x64.exe -Algorithm SHA256
 ```
 
 Compare the output hash against `SHA256SUMS.txt`.
